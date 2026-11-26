@@ -13,16 +13,16 @@
 :root {
   /* Golden taupe theme */
   --palette-gold: white;
-  --palette-olive: #cfc94c;
+  --palette-olive: #1456e5;
   --palette-ivory: white;
-  --palette-orange: #d1c705ab;
-  --site-background-color: #F7F4EE;
+  --palette-orange: #0550d1a9;
+  --site-background-color: #efeef7;
   --background-color: var(--palette-ivory);
   --light-color: var(--palette-olive);
   --dark-color: var(--palette-orange);
-  --text-color: #302A24;
-  --link-color: #76502B;
-  --link-hover-color: #302A24;
+  --text-color: #080706;
+  --link-color: #22237a;
+  --link-hover-color: #050152;
 
   /* fonts */
   --body-font-family: roboto, roboto-fallback, sans-serif;
